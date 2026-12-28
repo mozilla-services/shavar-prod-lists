@@ -2838,6 +2838,7 @@
         "Adsupply": {
           "http://www.adsupply.com/": [
             "4dsply.com",
+            "ad.twinrdengine.com",
             "adsupply.com"
           ]
         }
@@ -2984,6 +2985,7 @@
       {
         "AdWorldMedia": {
           "https://adworldmedia.com": [
+            "aaaconnect.info",
             "adultadworld.com"
           ]
         }
@@ -3711,7 +3713,9 @@
       {
         "BackBeat Media": {
           "http://www.backbeatmedia.com/": [
-            "backbeatmedia.com"
+            "adserver1-images.backbeatmedia.com",
+            "adserver1.backbeatmedia.com",
+            "bullseye.backbeatmedia.com"
           ]
         }
       },
@@ -3719,7 +3723,8 @@
         "Baidu": {
           "https://baidu.com": [
             "mediago.io",
-            "popin.cc"
+            "popin.cc",
+            "tracenep.bidnest.cc"
           ]
         }
       },
@@ -4168,7 +4173,8 @@
           "https://bytedance.com": [
             "pangle-ads.com",
             "tiktok.com",
-            "tiktokv.us"
+            "tiktokv.us",
+            "tiktokw.us"
           ]
         }
       },
@@ -4441,10 +4447,20 @@
         }
       },
       {
+        "ClickAdilla": {
+          "https://clickadilla.com": [
+            "capndr.com",
+            "ntvpforever.com"
+          ]
+        }
+      },
+      {
         "Clickadu": {
           "https://clickadu.com/": [
+            "bartererfaxtingling.com",
             "bncloudfl.com",
             "campfirecroutondecorator.com",
+            "coosync.com",
             "deductgreedyheadroom.com",
             "demandingoverdriveunthread.com",
             "earmuffpostnasalrisotto.com",
@@ -5542,11 +5558,17 @@
       {
         "ExoClick": {
           "http://www.exoclick.com/": [
+            "chmsrv.com",
+            "chnsrv.com",
+            "eln7dc.com",
             "exdynsrv.com",
             "exoclick.com",
             "exosrv.com",
+            "opoxv.com",
+            "pemsrv.com",
             "realsrv.com",
-            "wpncdn.com"
+            "wpncdn.com",
+            "zlinkw.com"
           ]
         }
       },
@@ -6365,7 +6387,8 @@
         "ID5": {
           "http://id5.io/": [
             "eu-1-id5-sync.com",
-            "id5-sync.com"
+            "id5-sync.com",
+            "id5-tech.io"
           ]
         }
       },
@@ -7730,6 +7753,7 @@
             "bat.bing.com",
             "bizo.com",
             "bizographics.com",
+            "c.bing.com",
             "drawbrid.ge",
             "msads.net",
             "oribi.io",
@@ -8864,6 +8888,13 @@
         }
       },
       {
+        "Pinterest": {
+          "http://pinterest.com/": [
+            "ct.pinterest.com"
+          ]
+        }
+      },
+      {
         "Pixalate": {
           "https://pixalate.com": [
             "adrta.com"
@@ -9536,6 +9567,13 @@
         }
       },
       {
+        "ROI Media Consultants": {
+          "https://roimediaconsultants.com/": [
+            "roimediaconsultants.com"
+          ]
+        }
+      },
+      {
         "Rokt": {
           "https://rokt.com": [
             "rokt.com"
@@ -10022,6 +10060,13 @@
         }
       },
       {
+        "Smi": {
+          "http://24smi.net": [
+            "pxltag.com"
+          ]
+        }
+      },
+      {
         "SMI2": {
           "https://smi2.ru/": [
             "smi2.ru"
@@ -10275,10 +10320,12 @@
       {
         "Stripchat": {
           "https://stripchat.com/": [
+            "marzaent.com",
             "stripchat.com",
             "stripst.com",
             "strpst.com",
-            "xlivrdr.com"
+            "xlivrdr.com",
+            "xxxjmp.com"
           ]
         }
       },
@@ -10799,6 +10846,8 @@
       {
         "TrafficStars": {
           "https://trafficstars.com/": [
+            "fozekikikiminu.com",
+            "juneworewyjyna.com",
             "trafficfactory.biz",
             "trafficfactory.com",
             "tsyndicate.com"
@@ -11665,6 +11714,7 @@
             "bluelithium.com",
             "brightroll.com",
             "btrll.com",
+            "c2shb.pubgw.yahoo.com",
             "dapper.net",
             "flurry.com",
             "interclick.com",
@@ -11676,6 +11726,7 @@
             "nexage.com",
             "oath.com",
             "overture.com",
+            "pbs.yahoo.com",
             "pictela.com",
             "pictela.net",
             "rightmedia.com",
@@ -12678,6 +12729,14 @@
         }
       },
       {
+        "PubNub": {
+          "https://pubnub.com": [
+            "pndsn.com",
+            "pubnub.com"
+          ]
+        }
+      },
+      {
         "Qualtrics": {
           "https://www.qualtrics.com": [
             "qualtrics.com"
@@ -13003,6 +13062,13 @@
         }
       },
       {
+        "ActiveProspect": {
+          "https://activeprospect.com/": [
+            "leadid.com"
+          ]
+        }
+      },
+      {
         "AddFreeStats": {
           "http://www.addfreestats.com/": [
             "3dstats.com",
@@ -13024,6 +13090,13 @@
         "Adstra": {
           "https://adstradata.com/": [
             "bluecava.com"
+          ]
+        }
+      },
+      {
+        "agma": {
+          "https://www.agma-mmc.de/": [
+            "agma-analytics.de"
           ]
         }
       },
@@ -13626,9 +13699,10 @@
         }
       },
       {
-        "Dealfront ": {
+        "Dealfront": {
           "https://dealfront.com": [
-            "leadfeeder.com"
+            "leadfeeder.com",
+            "lfeeder.com"
           ]
         }
       },
@@ -14811,6 +14885,13 @@
         }
       },
       {
+        "Pinterest": {
+          "http://pinterest.com/": [
+            "log.pinterest.com"
+          ]
+        }
+      },
+      {
         "PixAnalytics": {
           "https://pixanalytics.com/": [
             "pixanalytics.com"
@@ -14869,9 +14950,9 @@
         }
       },
       {
-        "PubNub": {
-          "https://pubnub.com": [
-            "pubnub.com"
+        "Qualtrics": {
+          "https://www.qualtrics.com": [
+            "sr.qualtrics.com"
           ]
         }
       },
@@ -14935,6 +15016,13 @@
         "ReportGarden": {
           "https://reportgarden.com": [
             "gaug.es"
+          ]
+        }
+      },
+      {
+        "ResponsiveAds": {
+          "https://responsiveads.com/": [
+            "analytics.responsiveads.com"
           ]
         }
       },
@@ -16264,6 +16352,7 @@
       {
         "Clickadu": {
           "https://clickadu.com/": [
+            "bartererfaxtingling.com",
             "campfirecroutondecorator.com",
             "deductgreedyheadroom.com",
             "demandingoverdriveunthread.com",
