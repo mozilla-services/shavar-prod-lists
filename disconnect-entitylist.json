@@ -439,6 +439,16 @@
         "activengage.com"
       ]
     },
+    "ActiveProspect": {
+      "properties": [
+        "activeprospect.com",
+        "infutor.com",
+        "jornaya.com"
+      ],
+      "resources": [
+        "leadid.com"
+      ]
+    },
     "Act-On": {
       "properties": [
         "act-on.com",
@@ -1821,11 +1831,13 @@
     "Adsupply": {
       "properties": [
         "4dsply.com",
-        "adsupply.com"
+        "adsupply.com",
+        "twinred.com"
       ],
       "resources": [
         "4dsply.com",
-        "adsupply.com"
+        "adsupply.com",
+        "twinrdengine.com"
       ]
     },
     "adsxtits.com": {
@@ -1993,6 +2005,7 @@
         "adworldmedia.com"
       ],
       "resources": [
+        "aaaconnect.info",
         "adultadworld.com"
       ]
     },
@@ -2203,6 +2216,14 @@
       ],
       "resources": [
         "agilemeasure.com"
+      ]
+    },
+    "agma": {
+      "properties": [
+        "agma-mmc.de"
+      ],
+      "resources": [
+        "agma-analytics.de"
       ]
     },
     "Ai ACTIV": {
@@ -3562,6 +3583,7 @@
       "resources": [
         "baidu.com",
         "bdstatic.com",
+        "bidnest.cc",
         "mediago.io",
         "popin.cc"
       ]
@@ -4591,6 +4613,7 @@
         "tiktokcdn-us.com",
         "tiktokcdn.com",
         "tiktokv.us",
+        "tiktokw.us",
         "ttwstatic.com"
       ]
     },
@@ -5186,13 +5209,24 @@
         "leanplum.com"
       ]
     },
+    "ClickAdilla": {
+      "properties": [
+        "clickadilla.com"
+      ],
+      "resources": [
+        "capndr.com",
+        "ntvpforever.com"
+      ]
+    },
     "Clickadu": {
       "properties": [
         "clickadu.com"
       ],
       "resources": [
+        "bartererfaxtingling.com",
         "bncloudfl.com",
         "campfirecroutondecorator.com",
+        "coosync.com",
         "deductgreedyheadroom.com",
         "demandingoverdriveunthread.com",
         "earmuffpostnasalrisotto.com",
@@ -6235,12 +6269,13 @@
         "stormiq.com"
       ]
     },
-    "Dealfront ": {
+    "Dealfront": {
       "properties": [
         "dealfront.com"
       ],
       "resources": [
-        "leadfeeder.com"
+        "leadfeeder.com",
+        "lfeeder.com"
       ]
     },
     "Decide": {
@@ -7505,11 +7540,17 @@
         "exoclick.com"
       ],
       "resources": [
+        "chmsrv.com",
+        "chnsrv.com",
+        "eln7dc.com",
         "exdynsrv.com",
         "exoclick.com",
         "exosrv.com",
+        "opoxv.com",
+        "pemsrv.com",
         "realsrv.com",
-        "wpncdn.com"
+        "wpncdn.com",
+        "zlinkw.com"
       ]
     },
     "Expa": {
@@ -9784,7 +9825,8 @@
       ],
       "resources": [
         "eu-1-id5-sync.com",
-        "id5-sync.com"
+        "id5-sync.com",
+        "id5-tech.io"
       ]
     },
     "IDBLLC": {
@@ -15310,6 +15352,7 @@
         "pubnub.com"
       ],
       "resources": [
+        "pndsn.com",
         "pubnub.com"
       ]
     },
@@ -15909,6 +15952,14 @@
         "resonateinsights.com"
       ]
     },
+    "ResponsiveAds": {
+      "properties": [
+        "responsiveads.com"
+      ],
+      "resources": [
+        "responsiveads.com"
+      ]
+    },
     "RetailRocket": {
       "properties": [
         "retailrocket.net"
@@ -16052,6 +16103,14 @@
       ],
       "resources": [
         "rmmonline.com"
+      ]
+    },
+    "ROI Media Consultants": {
+      "properties": [
+        "roimediaconsultants.com"
+      ],
+      "resources": [
+        "roimediaconsultants.com"
       ]
     },
     "Rokt": {
@@ -16972,7 +17031,8 @@
         "24smi.net"
       ],
       "resources": [
-        "24smi.net"
+        "24smi.net",
+        "pxltag.com"
       ]
     },
     "SMI2": {
@@ -17676,10 +17736,12 @@
         "stripchat.com"
       ],
       "resources": [
+        "marzaent.com",
         "stripchat.com",
         "stripst.com",
         "strpst.com",
-        "xlivrdr.com"
+        "xlivrdr.com",
+        "xxxjmp.com"
       ]
     },
     "Stripe": {
@@ -18656,6 +18718,8 @@
         "trafficstars.com"
       ],
       "resources": [
+        "fozekikikiminu.com",
+        "juneworewyjyna.com",
         "trafficfactory.biz",
         "trafficfactory.com",
         "tsyndicate.com"
